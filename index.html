@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stranger Things Aventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+
+  <!-- INTRO -->
+  <div id="intro">
+    <h1>Hopper :</h1>
+    <img id="dialog-img-intro" class="dialog-img" src="images/hopper.png" alt="Hopper">
+    <p>“Eleven a disparu, retrouve-la vite !”</p>
+    <button onclick="startGame()">Suivant</button>
+  </div>
+
+  <!-- RECHERCHE MONDE NORMAL -->
+  <div id="normal" class="hidden">
+    <h2>Recherche dans le Monde Normal</h2>
+    <img id="dialog-img-normal" class="dialog-img" src="images/normal.png" alt="Recherche">
+    <p id="normal-text"></p>
+    <button id="choice1"></button>
+    <button id="choice2"></button>
+    <p>Vies : <span id="lives-normal">3</span></p>
+  </div>
+
+  <!-- BRAVO -->
+  <div id="bravo" class="hidden">
+    <h2>BRAVO !</h2>
+    <img id="dialog-img-bravo" class="dialog-img" src="images/bravo.png" alt="Bravo">
+    <p>Tu as retrouvé Elfe !</p>
+    <button onclick="showElevenMessage()">Suivant</button>
+  </div>
+
+  <!-- MESSAGE ELEVEN -->
+  <div id="eleven" class="hidden">
+    <h2>Eleven :</h2>
+    <img id="dialog-img-eleven" class="dialog-img" src="images/eleven.png" alt="Eleven">
+    <p>“Vite, Will est en danger ! ALLONS DANS LE MONDE À L’ENVERS !”</p>
+    <button onclick="enterUpsideDown()">Suivant</button>
+  </div>
+
+  <!-- MONDE À L’ENVERS -->
+  <div id="upside" class="hidden upside">
+    <h2>Le Monde à l’Envers</h2>
+    <img id="dialog-img-upside" class="dialog-img" src="images/upside.png" alt="Upside Down">
+    <p>Tout devient sombre… reste concentré !</p>
+    <button onclick="startBattle()">Entrer dans le combat final</button>
+  </div>
+
+  <!-- COMBAT FINAL -->
+  <div id="battle" class="hidden">
+    <h2>Combat final : Will vs Vecna</h2>
+     <img id="dialog-img-battle" class="dialog-img" src="images/battle.png" alt="Combat">
+    <p id="battle-text"></p>
+    <button id="attack1"></button>
+    <button id="attack2"></button>
+    <p>Vies : <span id="lives-battle">3</span></p>
+  </div>
+
+  <!-- FIN -->
+  <div id="end" class="hidden">
+    <h2>Félicitations !</h2>
+    <p>Tu as retrouvé Eleven et vaincu Vecna ! Hawkins est sauvé et tu confirmes ton statut de la plus forte des mimis je t'aime ! ❤️</p>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

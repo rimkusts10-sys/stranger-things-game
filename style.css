@@ -1,0 +1,80 @@
+/* --- Styles généraux --- */
+body { 
+  margin:0; 
+  font-family:sans-serif; 
+  background:#111; 
+  color:#fff; 
+  display:flex; 
+  justify-content:center; 
+  align-items:center; 
+  height:100vh; 
+  text-align:center; 
+  transition: background 0.5s; 
+}
+
+#game { max-width:600px; width:90%; }
+
+button { 
+  margin:10px; 
+  padding:10px 20px; 
+  font-size:1rem; 
+  cursor:pointer; 
+  border:none; 
+  border-radius:5px; 
+  transition:0.2s; 
+}
+
+.hidden { display:none; }
+
+/* --- Images responsive 16:9 --- */
+.dialog-img {
+  display:block;
+  margin:10px auto;
+  width:100%;
+  max-width:640px; /* largeur native */
+  aspect-ratio: 16 / 9; /* conserve le ratio 640x390 */
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* --- Thème Monde Normal (Recherche) --- */
+body.searching {
+  background: #000000; /* bleu sombre / aventure */
+}
+
+body.searching button {
+  background: #001f3f; /* bleu nuit */
+  color: #fff;
+}
+
+body.searching button:hover {
+  background: #003366;
+}
+
+/* --- Monde à l’Envers --- */
+.upside { 
+  background:#220000; 
+  animation:glitch 1s infinite; 
+}
+
+.upside button {
+  background:#e50914;
+  color:#fff;
+  animation: glitchButton 1.5s infinite;
+}
+
+/* --- Glitch text animation --- */
+@keyframes glitch {
+  0%{color:#fff;}
+  25%{color:#ff0000;}
+  50%{color:#fff;}
+  75%{color:#ff0000;}
+  100%{color:#fff;}
+}
+
+@keyframes glitchButton {
+  0%,100% { transform: translate(0,0); }
+  25% { transform: translate(2px,-2px); }
+  50% { transform: translate(-2px,2px); }
+  75% { transform: translate(2px,2px); }
+}
